@@ -46,12 +46,12 @@ standby_mode = False
 last_seen_time = time.time()
 STANDBY_THRESHOLD = 5.0 # Seconds before dimming system power
 
-print("🚀 Vision Assistant Core Active. Press 'q' in the view window to exit safely.")
+print(" Vision Assistant Core Active. Press 'q' in the view window to exit safely.")
 
 while cap.isOpened():
     ret, frame = cap.read()
     if not ret:
-        print("⚠️ Failed to grab hardware camera frame.")
+        print("Failed to grab hardware camera frame.")
         break
         
     # Flip the frame horizontally for a intuitive selfie-view mirror experience
