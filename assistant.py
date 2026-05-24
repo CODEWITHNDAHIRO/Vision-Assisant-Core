@@ -51,7 +51,7 @@ print(" Vision Assistant Core Active. Press 'q' in the view window to exit safel
 while cap.isOpened():
     ret, frame = cap.read()
     if not ret:
-        print("Failed to grab hardware camera frame.")
+        print(" Failed to grab hardware camera frame.")
         break
         
     # Flip the frame horizontally for a intuitive selfie-view mirror experience
