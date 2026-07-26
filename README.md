@@ -76,6 +76,10 @@ This project includes a comprehensive FIX_LOG.md that documents the resolution o
 ├── FIX_LOG.md           # Debugging History
 ├── .gitignore           # Version Control Settings
 └── logs/                # Local Telemetry (Ignored by Git)
+
+ ###live demo
+ffmpeg -i original_recording.mp4 -vf "fps=10,scale=700:-1:flags=lanczos" -loop 0 demo1.gif
+ffmpeg -i original_recording2.mp4 -vf "fps=10,scale=700:-1:flags=lanczos" -loop 0 demo2.gif
 Author
 Ndahiro P. — CODEWITHNDAHIRO (https://github.com/CODEWITHNDAHIRO)
 Aspiring AI Expert & Computer vision Engineer
